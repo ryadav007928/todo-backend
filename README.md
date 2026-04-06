@@ -29,5 +29,5 @@ This is a simple Todo Backend application built with Node.js, Express.js, MongoD
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-link>
+git clone repo-link
 cd todo-backend
